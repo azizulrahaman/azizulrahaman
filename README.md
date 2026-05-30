@@ -6,8 +6,7 @@
 # 👋 Hi, I'm Azizul Rahaman
 
 🎓 MS Cybersecurity & Network Administration | Touro University, New York
-🎯 SOC Analyst Track | Active Directory | Network Defense
-🌍 OPT Candidate | Based in New York
+🎯 SOC Analyst Track | Active Directory | Network Defense | Based in the  USA
 
 🔒 Focus Areas:
 - Active Directory Security & Privilege Escalation
