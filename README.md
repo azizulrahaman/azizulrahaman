@@ -45,11 +45,12 @@ An attack-to-detection pipeline: attack VulnHub targets, forward their logs to S
 
 ## Research & publications
 
-- **First author:** [Leakage-aware and imbalance-robust gradient boosting for intrusion detection in cyber-physical healthcare systems under adversarial AI threats](https://doi.org/10.1038/s41598-026-70077-5), *Scientific Reports*, 2026
-- **Second author:** [The dashboard says “perfect:” a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection](https://doi.org/10.3389/frai.2026.1928858), *Frontiers in Artificial Intelligence*, 2026
-- **Second author:** [Machine learning approaches for phishing detection and cybersecurity awareness in digital infrastructure](https://doi.org/10.3389/frai.2026.1875321), *Frontiers in Artificial Intelligence*, 2026
+- **First author:** [Leakage-aware and imbalance-robust gradient boosting for intrusion detection in cyber-physical healthcare systems under adversarial AI threats](https://doi.org/10.1038/s41598-026-70077-5), *Scientific Reports* 16, 36082 (2026)
+- **Second author:** [The dashboard says “perfect:” a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection](https://doi.org/10.3389/frai.2026.1928858), *Frontiers in Artificial Intelligence* 9, 1928858 (2026)
+- **Second author:** [Machine learning approaches for phishing detection and cybersecurity awareness in digital infrastructure](https://doi.org/10.3389/frai.2026.1875321), *Frontiers in Artificial Intelligence* 9, 1875321 (2026)
+- **Second author:** [Interpretable Deep Learning for Musculoskeletal Radiograph Classification: Optimizing CNN Architectures with Explainable Insights](https://doi.org/10.1109/ICSADL67539.2026.11452107), *2026 5th International Conference on Sentiment Analysis and Deep Learning (ICSADL)*, IEEE
 
-My research interests are intrusion detection, AI security, adversarial machine learning, and healthcare cybersecurity.
+My research interests are intrusion detection, AI security, adversarial machine learning, healthcare cybersecurity, and explainable medical image analysis.
 
 ## Technical skills
 
