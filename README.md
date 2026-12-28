@@ -15,7 +15,7 @@
 
 ## About me
 
-I'm a Junior Cybersecurity Analyst with **CompTIA Security+ (SY0-701)** and an **M.S. in Cybersecurity and Network Administration** from Touro University (2026). In my home lab I run **Splunk Enterprise**, attack Windows and Active Directory targets, triage the alerts, and write incident reports mapped to **MITRE ATT&CK**. Practicing attacks helps me understand how attackers behave, which makes me better at detecting them.
+I'm a Junior Cybersecurity Analyst with **CompTIA Security+ (SY0-701)** and an **M.S. in Cybersecurity and Network Administration** from Touro University (2026). In my home lab I run **Splunk Enterprise**, attack Windows and Active Directory targets, triage the alerts, and write incident reports. Practicing attacks helps me understand how attackers behave, which makes me better at detecting them.
 
 I'm looking for SOC analyst, cybersecurity analyst, and incident response roles. I'm based in Brooklyn, NY, open to relocating anywhere in the US, and available for all shifts.
 
@@ -61,7 +61,7 @@ My research interests are intrusion detection, AI security, adversarial machine 
 | Network analysis | Wireshark, Nmap, TCP/IP, DNS, firewall rules |
 | Endpoint & identity | Windows Server 2022, Active Directory, PowerShell, Linux |
 | Vulnerability assessment | OpenVAS, CVE and CVSS analysis, remediation reporting |
-| Offensive labs | Kali Linux, Metasploit, Burp Suite, John the Ripper, Hydra, Netcat |
+| Offensive labs | Kali Linux, Metasploit, John the Ripper, Hydra, Netcat |
 | Forensics & OSINT | ExifTool, SHA-256 hashing, satellite imagery, reverse image search |
 | Scripting & platforms | Python, Bash, SQL, VirtualBox, VMware, AWS fundamentals |
 
