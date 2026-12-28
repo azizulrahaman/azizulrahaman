@@ -1,142 +1,75 @@
 <p align="center">
-  <img src="1.png" width="100%" />
+  <a href="https://azizulrahaman.com">
+    <img src="1.png" width="100%" alt="Md Azizul Rahaman, Junior Cybersecurity Analyst, CompTIA Security+" />
+  </a>
 </p>
-
-
-# 👋 Hi, I'm Azizul Rahaman
-
-🎓 MS Cybersecurity & Network Administration | Touro University, New York
-🎯 SOC Analyst Track | Active Directory | Network Defense | Based in the  USA
-
-🔒 Focus Areas:
-- Active Directory Security & Privilege Escalation
-- Network Security & Traffic Analysis
-- Ethical Hacking & Vulnerability Assessment
-- Cloud & AWS Security Fundamentals
-- OSINT & Threat Intelligence
-
-🔧 Hands-on Experience:
-- Hack The Box (Driver, Sauna, Sau, GoldenEye, Lame)
-- Metasploitable2 — Full pentest report (11 vulns, 5 Critical)
-- Kali Linux, Nmap, Metasploit, Burp Suite
-- AWS Security Labs
-- Packet Tracer & Network Design
-
-📝 Currently strengthening:
-- SIEM concepts
-- Log analysis
-- Blue Team fundamentals
-- Detection & Response techniques
-
----
-
-## 🔥 About Me
-- 🌱 Currently learning **Networking, Ethical Hacking, Penetration Testing, Active Directory attacks, Web App Security, and Cloud Security**
-- 🔭 Hands-on projects: **HTB (Driver, Sauna, Sau, GoldenEye, Lame), SQL Injection labs, AWS + Kali environment**
-- 🎯 Career Goal: Become a **Cybersecurity Analyst / SOC Analyst / Penetration Tester**
-- 🌍 International student passionate about helping others in cybersecurity  
-- 🤝 Looking to collaborate on **security research, OSINT investigations, and red/blue team labs**
-
----
-
-## 🛠️ Skills & Tools
-
-<p align="left">
-
-<!-- Languages & Scripting -->
-<img src="https://img.shields.io/badge/Python_Basic-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash_Scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-<!-- Cybersecurity Tools -->
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-<img src="https://img.shields.io/badge/Nmap-2C8EBB?style=for-the-badge&logo=nmap&logoColor=white" />
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-<img src="https://img.shields.io/badge/Metasploit_Framework-4C4C4C?style=for-the-badge&logo=metasploit&logoColor=white" />
-<img src="https://img.shields.io/badge/Hydra-800000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hashcat-9B59B6?style=for-the-badge&logo=hashnode&logoColor=white" />
-<img src="https://img.shields.io/badge/Nessus-1A1A80?style=for-the-badge&logo=tenable&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenVAS-3FA037?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Netcat-000000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/John_the_Ripper-CC0000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge" />
-
-<!-- Platforms & Environments -->
-<img src="https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/Active_Directory-0C63BD?style=for-the-badge&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS_Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/VirtualBox-21416B?style=for-the-badge&logo=virtualbox&logoColor=white" />
-<img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
-<img src="https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-
-<!-- Networking & System Admin -->
-<img src="https://img.shields.io/badge/TCP/IP_Configuration-125C8F?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Windows_Troubleshooting-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/Network_Setup-1ABC9C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Firewall_Config-CC0000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/VLAN_Design-1ABC9C?style=for-the-badge" />
-
-<!-- IT Support / Other Skills -->
-<img src="https://img.shields.io/badge/Microsoft_Office-0078D4?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
-<img src="https://img.shields.io/badge/Risk_Awareness-9B59B6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Data_Protection-CC0000?style=for-the-badge" />
-
-<!-- SOC & Threat Skills -->
-<img src="https://img.shields.io/badge/OSINT-000000?style=for-the-badge&logo=probot&logoColor=white" />
-<img src="https://img.shields.io/badge/Threat_Analysis-8E44AD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Network_Defense-1ABC9C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Incident_Response-CC0000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CVE_Exploitation-8E44AD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Privilege_Escalation-800000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Network_Defense-1ABC9C?style=for-the-badge" />
-
-</p>
-
----
-
-## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=azizulrahaman&show_icons=true&theme=tokyonight" height="180px"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=azizulrahaman&theme=tokyonight" height="180px"/>
+  <a href="https://azizulrahaman.com"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/azizulrahaman"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:azizulabir2@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=MUV7zUIAAAAJ&hl=en"><b>Google Scholar</b></a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0009-1464-672X"><b>ORCID</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@azizul_rahaman"><b>YouTube</b></a>
 </p>
 
----
+## About me
 
-## 🔥 Top Languages
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azizulrahaman&theme=tokyonight" />
-</p>
+I'm a Junior Cybersecurity Analyst with **CompTIA Security+ (SY0-701)** and an **M.S. in Cybersecurity and Network Administration** from Touro University (2026). In my home lab I run **Splunk Enterprise**, attack Windows and Active Directory targets, triage the alerts, and write incident reports mapped to **MITRE ATT&CK**. Practicing attacks helps me understand how attackers behave, which makes me better at detecting them.
 
+I'm looking for SOC analyst, cybersecurity analyst, and incident response roles. I'm based in Brooklyn, NY, open to relocating anywhere in the US, and available for all shifts.
 
----
+## Security operations projects
 
-## 📬 Connect With Me
- [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/in/azizulrahaman-cyber-azizulsecured)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-red?logo=tryhackme)](https://tryhackme.com/p/YOURUSERNAME)
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-green?logo=hackthebox)](https://app.hackthebox.com/profile/YOURID)
-<p align="left">
-<a href="mailto:azizulabir2@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-</p>
+| Project | What I did |
+| --- | --- |
+| [SOC Analyst Home Lab](https://github.com/azizulrahaman/SOC-Analyst-Home-Lab) | Built a VirtualBox lab with Kali Linux, Ubuntu Server, and Windows 10 to practice monitoring, detection, and incident response. |
+| [Failed logon detection in Splunk](https://github.com/azizulrahaman/SOC-Analyst-Home-Lab#project-4-log-analysis-with-splunk-siem) | Forwarded Windows Security logs to Splunk with the Universal Forwarder and used SPL to compare failed logons (Event ID 4625) with successful ones (4624). |
+| [Active Directory audit](https://github.com/azizulrahaman/SOC-Analyst-Home-Lab#project-6-active-directory-security-audit) and [incident response](https://github.com/azizulrahaman/SOC-Analyst-Home-Lab#project-7-incident-response-simulation) | Audited a Windows Server 2022 domain for misconfigurations, detected a simulated brute-force attack in the event logs, disabled the targeted account with PowerShell, and wrote a PICERL incident report. |
+| [Threat intelligence investigation](https://github.com/azizulrahaman/SOC-Analyst-Home-Lab#project-8-threat-intelligence) | Confirmed a suspicious IP as a Tor exit node with VirusTotal (17/91 detections), blocked it with a Windows Firewall rule, and documented the IOCs. |
+| [GEOINT & image forensics](https://github.com/azizulrahaman/geoint-image-forensics) | Geolocated a public photo using satellite imagery and reverse image search, then used ExifTool and SHA-256 hashes to show how easily image metadata can be faked and removed. |
 
----
+## Penetration testing
 
-## 🚀 Featured Projects
-- 🔐 **HTB Walkthroughs** — Driver, Sauna, Sau, Lame, GoldenEye  
-- 🛡️ **Security Vulnerability Case Study** — Path Traversal attack  
-- ☁️ **AWS + Kali Linux Attack Lab**  
-- 🧪 **SQL Injection Research** — WebGoat Intro, Advanced, Mitigation  
+| Project | Summary |
+| --- | --- |
+| [Metasploitable 2 penetration test](https://github.com/azizulrahaman/metasploitable2-penetration-test) | An authorized lab assessment with 11 findings, 5 of them critical, each with CVE and CVSS details and remediation advice. Includes my Python scripts for port scanning, banner grabbing, and SSH brute-force testing. |
+| [Hack The Box and VulnHub](https://github.com/azizulrahaman/ethical-hacking-penetration-testing) | Write-ups for the Hack The Box machines Blue, Driver, Lame, Legacy, Cap, and Sau, and for the VulnHub machine GoldenEye. I've also completed Hack The Box Sauna and VulnHub Mr. Robot. |
+| [Advanced Cybersecurity & Internet Technologies](https://github.com/azizulrahaman/advanced-cybersecurity-internet-tech) | Graduate coursework and labs on cloud security, firewalls, DNS security, NAT, and IPv6. |
 
----
+I did all offensive work in authorized labs, on intentionally vulnerable machines, or on training platforms.
 
-## 💡 Quote I Live By
-> **"Every expert was once a beginner. Keep learning, keep hacking, keep growing."**
+## Currently building
 
+An attack-to-detection pipeline: attack VulnHub targets, forward their logs to Splunk, write SPL detections, and publish the blue-team write-ups here.
 
+## Research & publications
 
+- **First author:** [Leakage-aware and imbalance-robust gradient boosting for intrusion detection in cyber-physical healthcare systems under adversarial AI threats](https://doi.org/10.1038/s41598-026-70077-5), *Scientific Reports*, 2026
+- **Second author:** [The dashboard says “perfect:” a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection](https://doi.org/10.3389/frai.2026.1928858), *Frontiers in Artificial Intelligence*, 2026
+- **Second author:** [Machine learning approaches for phishing detection and cybersecurity awareness in digital infrastructure](https://doi.org/10.3389/frai.2026.1875321), *Frontiers in Artificial Intelligence*, 2026
+
+My research interests are intrusion detection, AI security, adversarial machine learning, and healthcare cybersecurity.
+
+## Technical skills
+
+| Area | Tools and skills |
+| --- | --- |
+| SIEM & detection | Splunk Enterprise, Universal Forwarder, SPL, Windows event logs, MITRE ATT&CK |
+| Incident response | Alert triage, PICERL, IOC investigation, VirusTotal, containment, incident reports |
+| Network analysis | Wireshark, Nmap, TCP/IP, DNS, firewall rules |
+| Endpoint & identity | Windows Server 2022, Active Directory, PowerShell, Linux |
+| Vulnerability assessment | OpenVAS, CVE and CVSS analysis, remediation reporting |
+| Offensive labs | Kali Linux, Metasploit, Burp Suite, John the Ripper, Hydra, Netcat |
+| Forensics & OSINT | ExifTool, SHA-256 hashing, satellite imagery, reverse image search |
+| Scripting & platforms | Python, Bash, SQL, VirtualBox, VMware, AWS fundamentals |
+
+## Education & certifications
+
+- **M.S. in Cybersecurity and Network Administration**, Touro University, New York (2026)
+- **Bachelor of Computer Science (Hons)**, University Geomatika Malaysia (2020)
+- **CompTIA Security+ (SY0-701)**, 2026
+
+## SOC with Azizul
+
+My YouTube series, where I work through SOC skills in my own lab, starting with detecting failed logons in Splunk. [Watch it on YouTube](https://www.youtube.com/@azizul_rahaman).
